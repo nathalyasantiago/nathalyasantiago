@@ -13,8 +13,8 @@ Requests get lost in Slack. Projects live in someone's head. The founder is stil
 
 ### Featured work
 
-- 📂 **[ops-portfolio](https://github.com/nnathalyasantiago-cmd/ops-portfolio):** case studies, from a company-wide intake system (open queue down 54% in 8 weeks) to PMO and agency workspaces
-- 🧰 **[claude-ops-toolkit](https://github.com/nnathalyasantiago-cmd/claude-ops-toolkit):** the Claude skills, agent specs and templates I use in real ops work
+- 📂 **[ops-portfolio](https://github.com/nathalyasantiago/ops-portfolio):** case studies, from a company-wide intake system (open queue down 54% in 8 weeks) to PMO and agency workspaces
+- 🧰 **[claude-ops-toolkit](https://github.com/nathalyasantiago/claude-ops-toolkit):** the Claude skills, agent specs and templates I use in real ops work
 - ☀️ **[Morning Sunshine](https://morning-sunshine-green.vercel.app):** a calm one-screen morning app, built with Claude Code
 
 ### Toolkit
